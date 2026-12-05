@@ -64,5 +64,5 @@ Outputs: `outputs/YYYY-MM/`
 
 ## Related systems
 
-- [close-system](https://github.com/t4hdqm4ckx-cell/close-system) — month-end close automation; Reconciliation Agent in that system is a lighter version of this dedicated system
-- [headcount-agent](https://github.com/t4hdqm4ckx-cell/headcount-agent) — people cost analysis
+- [close-system](https://github.com/kamilkolacek/close-system) — month-end close automation; Reconciliation Agent in that system is a lighter version of this dedicated system
+- [headcount-agent](https://github.com/kamilkolacek/headcount-agent) — people cost analysis

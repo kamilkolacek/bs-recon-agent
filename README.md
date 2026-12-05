@@ -31,5 +31,5 @@ claude
 
 ## Related
 
-- [close-system](https://github.com/t4hdqm4ckx-cell/close-system) — month-end close automation
-- [headcount-agent](https://github.com/t4hdqm4ckx-cell/headcount-agent) — people cost analysis
+- [close-system](https://github.com/kamilkolacek/close-system) — month-end close automation
+- [headcount-agent](https://github.com/kamilkolacek/headcount-agent) — people cost analysis
