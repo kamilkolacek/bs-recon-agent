@@ -1,0 +1,48 @@
+entity,period,lender,facility,prepared_by,date
+LuminaUS,2026-11,Goldman Sachs BDC / Syndicate,Term Loan B + Revolver,Finance - Treasury,2026-11-30
+
+facility_summary,facility_type,original_amount,drawn_amount,available,maturity,rate,rate_basis
+Term Loan B,Term,400000000,350000000,N/A,2029-06-15,SOFR + 275bps,Monthly
+Revolving Credit Facility,Revolver,100000000,0,100000000,2028-06-15,SOFR + 225bps,As drawn
+
+lender_statement_nov_2026,,,,,
+opening_balance_per_lender,360000000.00,,,,,
+scheduled_principal_payment_nov,10000000.00,Payment due Nov 15,,,
+optional_prepayment_nov,0.00,,,,,
+closing_balance_per_lender,350000000.00,,,,,
+
+book_side_reconciliation,,,,,
+gl_balance_300100_opening,360000000.00,,,,,
+principal_payments_recorded,10000000.00,Wire out Nov 15 per bank,,,
+optional_prepayments,0.00,,,,,
+gl_balance_300100_closing,350000000.00,,,,,
+
+difference,0.00,TIED,,,,
+
+amortization_schedule_excerpt,,,,,,
+payment_date,beginning_balance,scheduled_principal,interest_at_sofr_plus_275,total_payment,ending_balance,sofr_assumption
+2026-09-15,380000000.00,10000000.00,1987500.00,11987500.00,370000000.00,7.20%
+2026-10-15,370000000.00,10000000.00,1935000.00,11935000.00,360000000.00,7.20%
+2026-11-15,360000000.00,10000000.00,1882500.00,11882500.00,350000000.00,7.20%
+2026-12-15,350000000.00,10000000.00,1830000.00,11830000.00,340000000.00,7.20%
+
+covenants_nov_2026,,,,,,
+covenant,requirement,actual,status,test_date
+Total Net Leverage Ratio,<=5.5x,4.2x,PASS,2026-09-30 (Q3 test)
+Interest Coverage Ratio,>=2.5x,3.8x,PASS,2026-09-30 (Q3 test)
+Minimum Liquidity,$50M cash + revolver availability,$285M,PASS,2026-11-30
+Capital Expenditure Limit,$75M per annum,$48M YTD,PASS,2026-11-30
+
+accrued_interest_reconciliation,,,,,,
+interest_accrued_nov_per_lender,1882500.00,,,,,
+interest_accrued_per_gl_210500_subset,1882500.00,included in Other Accruals (AC-5005),,,
+difference,0.00,TIED,,,,
+
+debt_issuance_costs_net,,,,,,
+original_issuance_costs,8500000.00,,,,,
+accumulated_amortization_prior,3541667.00,,,,,
+amortization_nov,70833.00,,,,,
+accumulated_amortization_ending,3612500.00,,,,,
+net_issuance_costs,4887500.00,Netted against LTD on balance sheet per ASC 835-30,,,
+
+NOTE: Long-term debt balance ties lender statement. No exceptions. Next covenant test Q4 (Dec 31). Revolver undrawn — $100M available liquidity buffer.

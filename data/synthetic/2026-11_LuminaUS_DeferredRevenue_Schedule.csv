@@ -1,0 +1,29 @@
+entity,period,prepared_by,date
+LuminaUS,2026-11,Finance - Revenue,2026-11-30
+
+account_code,account_name,dr_id,description,customer_segment,billing_type,prior_balance,billings_nov,revenue_recognized_nov,ending_balance,flag
+220100,Deferred Revenue - Subscription,DR-1001,Monthly Subscribers - US Tier 1 (Basic),Consumer,Monthly,18500000.00,18200000.00,18500000.00,18200000.00,Current - monthly churn normal
+220100,Deferred Revenue - Subscription,DR-1002,Monthly Subscribers - US Tier 2 (Premium),Consumer,Monthly,24000000.00,24500000.00,24000000.00,24500000.00,Current
+220100,Deferred Revenue - Subscription,DR-1003,Annual Subscribers - Prepaid (US),Consumer,Annual,22000000.00,24000000.00,20500000.00,25500000.00,Current - renewals in Nov
+220100,Deferred Revenue - Subscription,DR-1004,Enterprise / B2B Bundles,Enterprise,Annual,16000000.00,16500000.00,16500000.00,16000000.00,Current
+220100,Deferred Revenue - Subscription,DR-1005,Student / Education Plans,Consumer,Monthly,3500000.00,3800000.00,3500000.00,3800000.00,Current
+220100,Deferred Revenue - Subscription,DR-1006,Family Plans,Consumer,Monthly,8000000.00,4000000.00,5000000.00,7000000.00,Decrease - plan migration to Tier 1/2
+220100,Deferred Revenue - Subscription - SUBTOTAL,,,,,92000000.00,91000000.00,88000000.00,95000000.00,
+GL BALANCE 220100,,,,,,,,,95000000.00,Tied
+
+account_code,account_name,dr_id,description,customer_segment,billing_type,prior_balance,billings_nov,revenue_recognized_nov,ending_balance,flag
+220200,Deferred Revenue - Advertising,DR-2001,Google Ads - Q4 2026 Upfront,Enterprise,Quarterly,3200000.00,0.00,1600000.00,1600000.00,Current - 50% recognized in Nov
+220200,Deferred Revenue - Advertising,DR-2002,Meta Q4 Campaign,Enterprise,Monthly,1800000.00,1500000.00,1800000.00,1500000.00,Current
+220200,Deferred Revenue - Advertising,DR-2003,Programmatic Exchange Alpha - Q4 Block,Enterprise,Quarterly,1200000.00,0.00,400000.00,800000.00,Current
+220200,Deferred Revenue - Advertising,DR-2004,Premium Brand Partners - Sponsorship,Enterprise,Annual,1300000.00,0.00,100000.00,1200000.00,Current - annual deal
+220200,Deferred Revenue - Advertising,DR-2005,Digital Ad Network - Nov insertion,Enterprise,Monthly,0.00,2900000.00,2900000.00,0.00,Fully recognized - flight ended Nov 30
+220200,Deferred Revenue - Advertising,DR-2006,Social Media Syndicate - Nov,Enterprise,Monthly,0.00,750000.00,0.00,750000.00,Nov billed - recognition pending
+220200,Deferred Revenue - Advertising,DR-2007,Other small advertisers (<$200K each),Enterprise,Monthly,0.00,450000.00,0.00,2150000.00,Catch-all bucket - see detail
+220200,Deferred Revenue - Advertising - SUBTOTAL,,,,,7500000.00,5600000.00,6800000.00,8000000.00,
+GL BALANCE 220200,,,,,,,,,8000000.00,Tied
+
+COMBINED DEFERRED REVENUE,,,,,99500000.00,96600000.00,94800000.00,103000000.00
+GL TOTAL 220100+220200,,,,,,,,,103000000.00,EXCEPTION: Schedule total $103M vs GL $103M - Tied
+VARIANCE,,,,,,,,,0.00,Tied
+
+REVENUE RECOGNITION NOTE: All subscription revenue recognized ratably over service period. Advertising revenue recognized as impressions/clicks delivered per insertion order. No variable consideration estimates included above - see Revenue Desk file for SSP analysis.

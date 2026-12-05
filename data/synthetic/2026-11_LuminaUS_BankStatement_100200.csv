@@ -1,0 +1,14 @@
+source,account,bank,statement_period,statement_date,currency
+Fidelity Government Money Market,FIDELITY-MMF-9912,Fidelity Investments,2026-11-01 to 2026-11-30,2026-11-30,USD
+
+transaction_date,description,reference,debit,credit,running_balance
+2026-11-01,Opening Balance,,,83000000.00,83000000.00
+2026-11-03,Transfer In from Operating - Sweep,SWP-20261103,,2000000.00,85000000.00
+2026-11-14,Daily Dividend Accrual - Nov 1-14,DIV-NOV26A,,48500.00,85048500.00
+2026-11-15,Transfer Out to Operating - Liquidity Draw,SWP-20261115,100000.00,,84948500.00
+2026-11-28,Daily Dividend Accrual - Nov 15-28,DIV-NOV26B,,51500.00,85000000.00
+2026-11-30,Closing Balance,,,85000000.00,85000000.00
+
+reconciling_items_book_side,amount,age_days,flag
+Dividend accrual Nov 1-14 not yet booked to GL,48500.00,16,Current
+Dividend accrual Nov 15-28 not yet booked to GL,51500.00,2,Current

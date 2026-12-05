@@ -1,0 +1,30 @@
+entity,period,prepared_by,date
+All Entities - Lumina Streaming Co.,2026-11,Finance - Consolidation,2026-11-30
+
+intercompany_matrix,LuminaUS_Receivable,LuminaUS_Payable,LuminaEMEA_Receivable,LuminaEMEA_Payable,LuminaAPAC_Receivable,LuminaAPAC_Payable
+LuminaUS,12000000,8000000,,,
+LuminaEMEA,,,5500000,2800000,,
+LuminaAPAC,,,,,1800000,4600000
+
+account_mapping,entity,account_code,account_name,gl_balance
+IC Receivable,LuminaUS,230100,IC Receivable - LuminaUS,12000000
+IC Payable,LuminaUS,230200,IC Payable - LuminaUS,8000000
+IC Receivable,LuminaEMEA,240100,IC Receivable - LuminaEMEA,5500000
+IC Payable,LuminaEMEA,240200,IC Payable - LuminaEMEA,2800000
+IC Receivable,LuminaAPAC,N/A,IC Receivable - LuminaAPAC,1800000
+IC Payable,LuminaAPAC,N/A,IC Payable - LuminaAPAC,4600000
+
+matching_analysis,entity_a,entity_b,transaction_description,entity_a_balance,entity_b_balance,difference,flag
+Pair 1 - US / EMEA,LuminaUS (Receivable 230100),LuminaEMEA (Payable 240200),Content cost allocation - US to EMEA,12000000,2800000,9200000,MISMATCH - >$50K threshold. See detail below.
+Pair 2 - US / APAC,LuminaUS (Payable 230200),LuminaAPAC (Receivable),Shared services recharge - APAC to US,8000000,1800000,6200000,MISMATCH - >$50K threshold. See detail below.
+Pair 3 - EMEA / APAC,LuminaEMEA (Receivable 240100),LuminaAPAC (Payable),Regional sub-licensing - EMEA to APAC,5500000,4600000,900000,MISMATCH - >$50K threshold.
+
+mismatch_detail,pair,ic_id,description,amount,root_cause,proposed_resolution
+US/EMEA Mismatch Item 1,Pair 1,IC-US-EMEA-2611-001,Content cost allocation Nov batch - US booked; EMEA not yet processed,9200000.00,Timing - EMEA close 1 day behind US,EMEA to book counterparty entry. Target: Dec 2 BD1. No JE needed on US side.
+US/EMEA Mismatch Item 2,Pair 1,IC-US-EMEA-2609-004,Q3 true-up allocation - disputed rate card,75000.00,Classification dispute - EMEA treating as 3rd-party,Escalate to VP Finance both entities. Threshold >$50K - material.
+US/APAC Mismatch Item 1,Pair 2,IC-US-APAC-2611-001,Shared services recharge - IT and HR support Q4,6200000.00,Timing - APAC Nov close runs 2 business days behind US,APAC to book Nov shared services entry. Expected Dec 3.
+EMEA/APAC Mismatch Item 1,Pair 3,IC-EMEA-APAC-2610-002,Sub-license fee Oct - not reflected in APAC books,900000.00,Timing - one month lag in APAC sub-license recognition,APAC to accrue Oct sub-license. JE proposed in APAC package.
+
+EXCEPTION SUMMARY,,,,,,,
+Material mismatches (>$50K): 3 pairs with mismatches. Primary cause: timing differences across close calendars. One classification dispute (US/EMEA $75K) requires escalation.
+Recommendation: Implement IC confirmation cut-off policy — all IC entries must be booked by BD2 in both entities. Currently EMEA = BD1+1, APAC = BD1+2.

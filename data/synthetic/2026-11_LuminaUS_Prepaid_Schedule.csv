@@ -1,0 +1,21 @@
+entity,period,prepared_by,date
+LuminaUS,2026-11,Finance - Shared Services,2026-11-30
+
+account_code,account_name,vendor,contract_description,contract_start,contract_end,total_contract_value,monthly_amort,prior_balance,additions_nov,amortization_nov,ending_balance,gl_ending_balance,variance,flag
+130100,Prepaid Insurance,Marsh McLennan,D&O / E&O / GL / Property Package,2026-01-01,2026-12-31,3600000.00,300000.00,2700000.00,0.00,300000.00,2400000.00,2400000.00,0.00,Tied
+130200,Prepaid Software,Salesforce Inc,CRM Enterprise License (annual),2026-06-01,2027-05-31,2400000.00,200000.00,2000000.00,0.00,200000.00,1800000.00,,0.00,
+130200,Prepaid Software,Workday Inc,HCM + Finance Cloud (annual),2026-04-01,2027-03-31,1800000.00,150000.00,1350000.00,0.00,150000.00,1200000.00,,0.00,
+130200,Prepaid Software,Snowflake Inc,Data Cloud - Enterprise (annual),2026-09-01,2027-08-31,1440000.00,120000.00,720000.00,0.00,120000.00,600000.00,,0.00,
+130200,Prepaid Software,Tableau / Salesforce,BI Platform License (annual),2026-10-01,2027-09-31,480000.00,40000.00,480000.00,480000.00,40000.00,920000.00,,0.00,Renewal added Oct-26
+130200,Prepaid Software - SUBTOTAL,,,,,,,6200000.00,480000.00,510000.00,6170000.00,5800000.00,370000.00,Schedule does not tie GL - INVESTIGATE
+130100,Prepaid Insurance - schedule note,,,,,,,,,,,,,Tied - no exceptions
+130300,Prepaid Rent,Hudson Yards LLC,Office Lease - NYC HQ (floor 22-24),2025-01-01,2027-12-31,8400000.00,200000.00,1400000.00,0.00,200000.00,1200000.00,1200000.00,0.00,Tied
+130400,Prepaid Marketing,Horizon Media,Upfront Campaign Deposit Q4 2026,2026-09-01,2026-11-30,3600000.00,1200000.00,2400000.00,0.00,1200000.00,1200000.00,,0.00,
+130400,Prepaid Marketing,Dentsu Group,Digital Campaign - Q4,2026-10-01,2026-12-31,3600000.00,600000.00,800000.00,1800000.00,200000.00,2400000.00,,0.00,New insertion Oct-26
+130400,Prepaid Marketing - SUBTOTAL,,,,,,,3200000.00,1800000.00,1400000.00,3600000.00,3600000.00,0.00,Tied
+
+SCHEDULE TOTAL,,,,,,,,,2280000.00,2410000.00,13370000.00,13000000.00,370000.00,
+GL BALANCE (130100+130200+130300+130400),,,,,,,,,,,,,13000000.00,,
+VARIANCE,,,,,,,,,,,,,370000.00,EXCEPTION: >$5K threshold. Software sub-total does not tie GL. Review Tableau renewal entry.
+
+NOTE: Prepaid Software schedule total $6,170,000 vs GL $5,800,000. Difference of $370,000. Likely cause: Tableau renewal ($480K addition in Oct) partially amortized but GL entry may reflect net posting error. Recommend comparing GL detail to schedule line by line.

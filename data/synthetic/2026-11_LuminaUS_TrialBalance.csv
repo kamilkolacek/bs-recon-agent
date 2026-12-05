@@ -1,0 +1,23 @@
+account_code,account_name,entity,category,prior_period_balance,period_debits,period_credits,ending_balance,normal_side
+100100,Cash - Operating,LuminaUS,Cash,138420000,48350000,44270000,142500000,Debit
+100200,Cash - Money Market,LuminaUS,Cash,83000000,2100000,100000,85000000,Debit
+120100,AR - Trade,LuminaUS,Accounts Receivable,41200000,52800000,49000000,45000000,Debit
+120200,AR - Advertising,LuminaUS,Accounts Receivable,10500000,8900000,7400000,12000000,Debit
+130100,Prepaid Insurance,LuminaUS,Prepaids,2700000,0,300000,2400000,Debit
+130200,Prepaid Software,LuminaUS,Prepaids,6200000,480000,880000,5800000,Debit
+130300,Prepaid Rent,LuminaUS,Prepaids,1400000,0,200000,1200000,Debit
+130400,Prepaid Marketing,LuminaUS,Prepaids,3200000,1800000,1400000,3600000,Debit
+150100,PP&E - Net,LuminaUS,Fixed Assets,184500000,2100000,6600000,180000000,Debit
+150200,Intangibles - Net,LuminaUS,Fixed Assets,445000000,8000000,33000000,420000000,Debit
+200100,AP - Trade,LuminaUS,Accounts Payable,42000000,49000000,45000000,38000000,Credit
+200200,AP - Accrued,LuminaUS,Accounts Payable,12500000,8500000,11000000,15000000,Credit
+210100,Accrued Compensation,LuminaUS,Accrued Liabilities,19800000,19800000,22000000,22000000,Credit
+210200,Accrued Content,LuminaUS,Accrued Liabilities,72000000,12000000,25000000,85000000,Credit
+210300,Accrued Legal,LuminaUS,Accrued Liabilities,5200000,1500000,800000,4500000,Credit
+210400,Accrued Marketing,LuminaUS,Accrued Liabilities,15000000,9000000,12000000,18000000,Credit
+210500,Other Accruals,LuminaUS,Accrued Liabilities,7200000,2800000,2400000,6800000,Credit
+220100,Deferred Revenue - Subscription,LuminaUS,Deferred Revenue,92000000,88000000,91000000,95000000,Credit
+220200,Deferred Revenue - Advertising,LuminaUS,Deferred Revenue,7500000,6800000,7300000,8000000,Credit
+230100,IC Receivable - LuminaUS,LuminaUS,Intercompany,11000000,3500000,2500000,12000000,Debit
+230200,IC Payable - LuminaUS,LuminaUS,Intercompany,6000000,2000000,4000000,8000000,Credit
+300100,Long-Term Debt,LuminaUS,Long-Term Debt,360000000,12000000,2000000,350000000,Credit

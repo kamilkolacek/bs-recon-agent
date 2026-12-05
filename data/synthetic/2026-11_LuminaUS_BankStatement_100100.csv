@@ -1,0 +1,31 @@
+source,account,bank,statement_period,statement_date,currency
+Bank of America,4821-0047,Bank of America N.A.,2026-11-01 to 2026-11-30,2026-11-30,USD
+
+transaction_date,description,reference,debit,credit,running_balance
+2026-11-01,Opening Balance,,,138420000.00,138420000.00
+2026-11-03,Wire In - Subscriber Billing Batch 1,WIRE-20261103-001,,18500000.00,156920000.00
+2026-11-05,Wire Out - AWS Cloud Services,ACH-20261105-014,3200000.00,,153720000.00
+2026-11-07,Wire Out - Content License Payment - Paramount,WIRE-20261107-022,8750000.00,,144970000.00
+2026-11-10,Wire In - Advertising Revenue - Q4 Settle,WIRE-20261110-008,,4200000.00,149170000.00
+2026-11-12,Wire Out - Payroll Run Nov-A,ACH-20261112-031,11800000.00,,137370000.00
+2026-11-14,Check #4471 - Facilities Management Group,CHK-4471,285000.00,,137085000.00
+2026-11-15,Wire In - Subscriber Billing Batch 2,WIRE-20261115-002,,17200000.00,154285000.00
+2026-11-17,Wire Out - Google Workspace & GCP,ACH-20261117-019,980000.00,,153305000.00
+2026-11-19,Wire Out - Legal Retainer - Fenwick & West,WIRE-20261119-044,450000.00,,152855000.00
+2026-11-20,Check #4472 - Office Supplies Corp,CHK-4472,12400.00,,152842600.00
+2026-11-21,Wire Out - Content License Payment - Netflix Originals Share,WIRE-20261121-051,6800000.00,,146042600.00
+2026-11-22,Bank Service Charge - Nov 2026,BSC-NOV26,1850.00,,146040750.00
+2026-11-24,Wire In - Subscriber Billing Batch 3,WIRE-20261124-003,,8650000.00,154690750.00
+2026-11-25,Wire Out - Payroll Run Nov-B,ACH-20261125-038,10200000.00,,144490750.00
+2026-11-26,Wire Out - Marketing Agency - Horizon Media,WIRE-20261126-062,1850000.00,,142640750.00
+2026-11-28,Check #4473 - IT Hardware Vendor,CHK-4473,45000.00,,142595750.00
+2026-11-28,Interest Credit - Linked Sweep Account,INT-NOV26,,3500.00,142599250.00
+2026-11-30,Wire Out - Intercompany Transfer to LuminaEMEA,IC-20261130-001,2500000.00,,140099250.00
+2026-11-30,Wire In - Intercompany Settlement from LuminaAPAC,IC-20261130-002,,2400750.00,142500000.00
+2026-11-30,Closing Balance,,,142500000.00,142500000.00
+
+reconciling_items_book_side,amount,age_days,flag
+Outstanding Check #4468 - Vendor: TechParts Inc (issued 2026-09-19),45000.00,72,AGED >60d
+Outstanding Check #4470 - Vendor: DataCenter Supplies LLC (issued 2026-11-14),285000.00,16,Current
+Bank Service Charge Nov-26 not yet booked,-1850.00,0,Current
+Interest Credit Nov-26 not yet booked,3500.00,0,Current

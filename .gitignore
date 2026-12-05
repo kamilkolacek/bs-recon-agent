@@ -13,3 +13,6 @@ __pycache__/
 .DS_Store
 .env
 .envrc
+
+# Claude Code local state
+.claude/

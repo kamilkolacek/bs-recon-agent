@@ -1,0 +1,31 @@
+entity,period,source_system,prepared_by,date
+LuminaUS,2026-11,NetSuite Fixed Asset Module,Finance - Shared Services,2026-11-30
+
+asset_id,asset_description,account_code,category,acquisition_date,cost_basis,useful_life_months,method,accum_depreciation_prior,depreciation_nov,accum_depreciation_ending,net_book_value,in_service,flag
+FA-1001,NYC HQ Leasehold Improvements (Floor 22-24),150100,PP&E,2022-03-15,24000000.00,120,SL,11200000.00,200000.00,11400000.00,12600000.00,Yes,
+FA-1002,Data Center Equipment - Colo NY,150100,PP&E,2021-06-01,18500000.00,60,SL,16133333.00,308333.00,16441666.00,2058334.00,Yes,
+FA-1003,Streaming Infrastructure Servers - Gen 5,150100,PP&E,2023-11-01,42000000.00,36,SL,14000000.00,1166667.00,15166667.00,26833333.00,Yes,
+FA-1004,CDN Edge Hardware - US Nodes,150100,PP&E,2024-01-15,15000000.00,48,SL,2812500.00,312500.00,3125000.00,11875000.00,Yes,
+FA-1005,LA Office Build-Out (Floor 8),150100,PP&E,2023-08-01,8500000.00,84,SL,1107143.00,101190.00,1208333.00,7291667.00,Yes,
+FA-1006,Production Studio Equipment - NY,150100,PP&E,2022-09-01,6200000.00,60,SL,3100000.00,103333.00,3203333.00,2996667.00,Yes,
+FA-1007,Vehicles and Transport Fleet,150100,PP&E,2024-05-01,1200000.00,60,SL,140000.00,20000.00,160000.00,1040000.00,Yes,
+FA-1008,Furniture & Fixtures - NYC HQ,150100,PP&E,2022-03-15,2800000.00,84,SL,1033333.00,33333.00,1066666.00,1733334.00,Yes,
+FA-1009,CDN Edge Hardware - West Coast (CAPEX Nov-26),150100,PP&E,2026-11-01,2100000.00,48,SL,0.00,0.00,0.00,2100000.00,Yes,New addition Nov-26 - placed in service 11/1
+PP&E SUBTOTAL,,,,,120300000.00,,,,58526309.00,2245356.00,51771665.00,68528335.00,,
+GL BALANCE 150100,,,,,,,,,,,,,68528335.00,,
+VARIANCE 150100,,,,,,,,,,,,,0.00,TIED
+
+asset_id,asset_description,account_code,category,acquisition_date,cost_basis,useful_life_months,method,accum_amort_prior,amortization_nov,accum_amort_ending,net_book_value,in_service,flag
+IA-2001,Original Content Library - Series A (Lumina Originals S1),150200,Intangibles,2022-01-01,85000000.00,24,SL,85000000.00,0.00,85000000.00,0.00,Fully amortized - balance should be zero,EXCEPTION: Fully amortized but sub-record remains. Recommend GL write-off.
+IA-2002,Original Content Library - Series B (Lumina Originals S2-S4),150200,Intangibles,2023-06-01,120000000.00,36,SL,53333333.00,3333333.00,56666666.00,63333334.00,Yes,
+IA-2003,Licensed Content - Premium Tier Bundle (3yr),150200,Intangibles,2024-01-01,180000000.00,36,SL,65000000.00,5000000.00,70000000.00,110000000.00,Yes,
+IA-2004,Original Content Library - Series C (Lumina Originals S5-S7),150200,Intangibles,2024-09-01,96000000.00,36,SL,22400000.00,2666667.00,25066667.00,70933333.00,Yes,
+IA-2005,Tech Platform - Recommendation Engine v3,150200,Intangibles,2023-03-01,45000000.00,60,SL,22500000.00,750000.00,23250000.00,21750000.00,Yes,
+IA-2006,Licensed Content - Sports Rights 2yr,150200,Intangibles,2025-01-01,60000000.00,24,SL,22500000.00,2500000.00,25000000.00,35000000.00,Yes,
+IA-2007,Acquired IP - StreamLogic Patent Portfolio,150200,Intangibles,2025-07-01,40000000.00,120,SL,2666667.00,333333.00,3000000.00,37000000.00,Yes,
+IA-2008,Original Content Library - Series D (2026 slate),150200,Intangibles,2026-05-01,8000000.00,36,SL,1333333.00,222222.00,1555555.00,6444445.00,Yes,WIP - additions ongoing
+INTANGIBLES SUBTOTAL,,,,,634000000.00,,,,274733333.00,14805555.00,289538888.00,344461112.00,,
+GL BALANCE 150200,,,,,,,,,,,,,344461112.00,,
+VARIANCE 150200,,,,,,,,,,,,,0.00,TIED
+
+NOTE: IA-2001 (Series A) shows $0 net book value but asset record and accumulated amortization balance remain open. No impact on balance sheet but creates register clutter. Propose JE to clear cost and accum amort: DR Accum Amort $85M / CR Intangibles $85M.

@@ -1,0 +1,47 @@
+entity,period,prepared_by,date
+LuminaUS,2026-11,Finance - FP&A,2026-11-30
+
+account_code,account_name,accrual_id,accrual_description,accrual_type,related_vendor,first_recorded,last_reversed,prior_balance,additions_nov,reversals_nov,ending_balance,reversal_status,age_days,flag
+210100,Accrued Compensation,AC-1001,November Payroll - Salaried (Run Nov-B Dec 5),Recurring - Monthly,Internal - Payroll,2026-11-30,,0.00,11200000.00,0.00,11200000.00,Reversal pending Dec 5,0,Current
+210100,Accrued Compensation,AC-1002,November Payroll - Hourly / Variable,Recurring - Monthly,Internal - Payroll,2026-11-30,,0.00,4800000.00,0.00,4800000.00,Reversal pending Dec 5,0,Current
+210100,Accrued Compensation,AC-1003,Q4 Bonus Accrual - Estimate,Recurring - Quarterly,Internal - HR,2026-10-31,,3200000.00,3200000.00,3200000.00,3200000.00,Active - Q4 payment Dec/Jan,30,Current
+210100,Accrued Compensation,AC-1004,Severance - Former VP Engineering,One-time,Internal - Legal,2026-09-30,,2800000.00,0.00,0.00,2800000.00,Pending settlement - DO NOT REVERSE,61,EXCEPTION: At Risk - 61d. Confirm settlement timeline with Legal.
+210100,Accrued Compensation - SUBTOTAL,,,,,,,6000000.00,19200000.00,3200000.00,22000000.00,,,
+GL BALANCE 210100,,,,,,,,,,,22000000.00,,Tied
+
+210200,Accrued Content,AC-2001,Paramount Content License - Q4 2026,Recurring - Quarterly,Paramount Global,2026-10-31,,42000000.00,8500000.00,0.00,50500000.00,Active - Invoice expected Dec,30,Current
+210200,Accrued Content,AC-2002,Independent Studio - Series C Production,Recurring - Monthly,Lumina Studios LLC,2026-11-30,,0.00,12000000.00,0.00,12000000.00,Active - Production milestone,0,Current
+210200,Accrued Content,AC-2003,Music Licensing - ASCAP/BMI Q3 True-up,One-time,ASCAP / BMI,2026-08-31,,8500000.00,0.00,0.00,8500000.00,STALE - No reversal in 92 days,92,CRITICAL: >90d no reversal. Contact Licensing to confirm Q3 true-up invoiced. If invoiced - clear to AP. If not - re-estimate.
+210200,Accrued Content,AC-2004,Sports Rights - Live Events Q4,Recurring - Monthly,Sports Rights Clearinghouse,2026-11-30,,0.00,4500000.00,0.00,4500000.00,Active,0,Current
+210200,Accrued Content,AC-2005,Legacy Content Deal - Sunset Studios (pre-merger),One-time,Sunset Studios (inactive),2026-06-30,,2500000.00,0.00,0.00,2500000.00,STALE - 153d. Vendor dissolved. Recommend reversal.,153,CRITICAL: >90d. Vendor entity dissolved in Aug-26. Reversal required. Confidence: High.
+210200,Accrued Content,AC-2006,Digital Distribution - Apple iTunes Rev Share,Recurring - Monthly,Apple Inc,2026-11-30,,0.00,7000000.00,0.00,7000000.00,Active,0,Current
+210200,Accrued Content - SUBTOTAL,,,,,,,53000000.00,32000000.00,0.00,85000000.00,,,
+GL BALANCE 210200,,,,,,,,,,,85000000.00,,Tied
+
+210300,Accrued Legal,AC-3001,Weil Gotshal - Q3 Retainer Estimate,One-time,Weil Gotshal LLP,2026-08-31,,2500000.00,0.00,0.00,2500000.00,STALE - 91d. Invoice in dispute - see AP note VND-0301.,91,EXCEPTION: >90d. Coordinate with AP to resolve invoice dispute.
+210300,Accrued Legal,AC-3002,Wilson Sonsini - Ongoing M&A Advisory,Recurring - Monthly,Wilson Sonsini,2026-11-30,,0.00,800000.00,0.00,800000.00,Active,0,Current
+210300,Accrued Legal,AC-3003,Patent Litigation Reserve - XYZ Corp,One-time,External Counsel,2026-09-30,,2700000.00,0.00,800000.00,1900000.00,Partial reversal - settlement partial,61,Aged - monitor
+210300,Accrued Legal,AC-3004,FTC Inquiry - External Counsel Estimate,One-time,Multiple firms,2026-10-31,,0.00,0.00,0.00,0.00,Resolved - cleared Oct-31,30,Cleared
+210300,Accrued Legal,AC-3005,Remaining Legal Accruals - various,Recurring - Monthly,Various,2026-11-30,,0.00,0.00,0.00,0.00,See detail in Legal tracker,,
+210300,Accrued Legal - SUBTOTAL,,,,,,,5200000.00,800000.00,800000.00,4500000.00,,,
+GL BALANCE 210300,,,,,,,,,,,4500000.00,,Tied
+
+210400,Accrued Marketing,AC-4001,Horizon Media - Q4 Campaign Balance,Recurring - Quarterly,Horizon Media LLC,2026-09-01,,4800000.00,0.00,0.00,4800000.00,Active - Campaign runs through Nov,91,EXCEPTION: >90d but active campaign. Confirm with Marketing that campaign deliverables ongoing.
+210400,Accrued Marketing,AC-4002,Dentsu Group - Digital Campaign,Recurring - Monthly,Dentsu Group,2026-10-01,,3000000.00,3000000.00,3000000.00,3000000.00,Active - monthly cadence,30,Current
+210400,Accrued Marketing,AC-4003,Super Bowl LX Deposit - Media Buy 2027,One-time,CBS / Paramount,2026-11-01,,0.00,9000000.00,0.00,9000000.00,Active - Event Feb 2027,29,Current - long-term deposit
+210400,Accrued Marketing,AC-4004,Influencer Campaign - Q4 Social,Recurring - Monthly,Multiple creators,2026-11-30,,0.00,0.00,0.00,0.00,Not yet accrued - estimate in process,,
+210400,Accrued Marketing,AC-4005,Other Marketing Accruals - various,Recurring - Monthly,Various,2026-11-30,,0.00,0.00,0.00,1200000.00,Catch-all for items <$100K,,
+210400,Accrued Marketing - SUBTOTAL,,,,,,,7800000.00,12000000.00,3000000.00,18000000.00,,,
+GL BALANCE 210400,,,,,,,,,,,18000000.00,,Tied
+
+210500,Other Accruals,AC-5001,Utilities - Nov 2026 Estimate,Recurring - Monthly,ConEdison / PG&E,2026-11-30,,0.00,450000.00,0.00,450000.00,Reversal Dec 5,0,Current
+210500,Other Accruals,AC-5002,Telecom & Internet - Nov Estimate,Recurring - Monthly,AT&T / Verizon,2026-11-30,,0.00,280000.00,0.00,280000.00,Reversal Dec 5,0,Current
+210500,Other Accruals,AC-5003,Property Tax Installment Q4,Recurring - Quarterly,NYC Dept of Finance,2026-10-01,,2100000.00,0.00,0.00,2100000.00,Active - payment Jan 2027,60,Aged - normal for property tax cycle
+210500,Other Accruals,AC-5004,D&O Insurance Tail - Former CFO,One-time,Marsh McLennan,2026-08-01,,1800000.00,0.00,800000.00,1000000.00,Partial payout made,121,CRITICAL: >90d. Confirm remaining tail period with HR/Legal.
+210500,Other Accruals,AC-5005,Other Misc Accruals,Recurring - Monthly,Various,2026-11-30,,3300000.00,2070000.00,1600000.00,2970000.00,Various statuses,,
+210500,Other Accruals - SUBTOTAL,,,,,,,7200000.00,2800000.00,2400000.00,6800000.00,,,
+GL BALANCE 210500,,,,,,,,,,,6800000.00,,Tied
+
+EXCEPTION SUMMARY,,,,,,,,,,,,,,
+Critical (>90d no reversal): AC-2003 Music Licensing $8.5M | AC-2005 Sunset Studios $2.5M | AC-5004 D&O Tail $1.0M,,,,,,,,,,,,,,
+At Risk (61-90d): AC-1004 Severance $2.8M | AC-3001 Legal Retainer $2.5M | AC-4001 Horizon Campaign $4.8M,,,,,,,,,,,,,,
